@@ -1,0 +1,31 @@
+
+<!DOCTYPE html>
+
+<html>
+    <head>
+        <title>esaplaw</title>
+    </head>
+    <body>
+        <h1>esaplaw</h1>
+        <p id="qosiw"></p>
+        <p id="aliw"></p>
+        <p id="kobeytiw"></p>
+        <p id="boliw"></p>
+        <script>
+            let san_1 = 30;
+            let san_2 = 10;
+            let qosindi = san_1 + san_2;
+            let ayirmasi = san_1 -san_2;
+            let kobeymesi =san_1 * san_2;
+            let boliw = san_1 / san_2;
+            document.getElementById("qosiw").textContent = qosindi;
+            document.getElementById("aliw").textContent = ayirmasi;
+            document.getElementById("kobeytiw").textContent = kobeymesi;
+            document.getElementById("boliw").textContent = boliw;
+        </script>
+
+        <script>periyzat</script>
+    </body>   
+</html>
+
+
